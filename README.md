@@ -5,10 +5,7 @@ Telegram-бот с искусственным интеллектом на баз
 ## Возможности
 - Общение с AI на русском языке.
 - Контекст диалога.
-- Команда /start.
-- Команда /help.
-- Команда /reset.
-- Команда /about.
+- Команды `/start`, `/help`, `/reset`, `/about`.
 
 ## Требования
 - Python 3.12+
@@ -19,19 +16,25 @@ Telegram-бот с искусственным интеллектом на баз
 
 Создай файл `.env` и добавь в него:
 
+```env
 TELEGRAM_BOT_TOKEN=твой_токен_бота
 GEMINI_API_KEY=твой_ключ_gemini
 GEMINI_MODEL=gemini-3.5-flash-lite
+```
 
 ## Запуск
 
 Установи зависимости:
 
+```bash
 pip install -r requirements.txt
+```
 
 Запусти бота:
 
+```bash
 python bot.py
+```
 
 ## Безопасность
 
