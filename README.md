@@ -1,42 +1,38 @@
-# Liza AI — Telegram-бот для Windows
+# Liza AI — Telegram-бот
+
+Telegram-бот с искусственным интеллектом на базе Google Gemini.
+
+## Возможности
+- Общение с AI на русском языке.
+- Контекст диалога.
+- Команда /start.
+- Команда /help.
+- Команда /reset.
+- Команда /about.
 
 ## Требования
-- Python 3.12
-- Токен Telegram-бота от @BotFather
-- OpenAI API key с настроенным API billing
+- Python 3.12+
+- Telegram Bot Token от @BotFather
+- Gemini API Key от Google AI Studio
 
-Подписка ChatGPT и оплата OpenAI API — разные вещи.
+## Настройка
 
-## Установка на Windows
+Создай файл `.env` и добавь в него:
 
-Откройте CMD или PowerShell в папке проекта и выполните:
+TELEGRAM_BOT_TOKEN=твой_токен_бота
+GEMINI_API_KEY=твой_ключ_gemini
+GEMINI_MODEL=gemini-3.5-flash-lite
 
-```powershell
-py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install --upgrade pip
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-```
+## Запуск
 
-Скопируйте `.env.example` в `.env` (в Проводнике можно создать копию и назвать её `.env`).
-Откройте `.env` в Блокноте и вставьте свои значения вместо примеров:
+Установи зависимости:
 
-- `TELEGRAM_BOT_TOKEN` — новый токен от BotFather
-- `OPENAI_API_KEY` — ключ с https://platform.openai.com/api-keys
+pip install -r requirements.txt
 
-Не отправляйте токены в чаты и никому их не показывайте.
+Запусти бота:
 
-Запуск:
+python bot.py
 
-```powershell
-.\.venv\Scripts\python.exe bot.py
-```
+## Безопасность
 
-Пока окно терминала открыто, бот работает. Для остановки нажмите Ctrl+C.
-
-## Команды бота
-- `/start` — начать
-- `/help` — помощь
-- `/about` — информация
-- `/reset` — очистить историю диалога
-
-История хранится только в оперативной памяти и сбрасывается при перезапуске.
+Не публикуй файл `.env` и не передавай никому свои API-ключи.
